@@ -14,3 +14,5 @@ for all files at a time - git add .
 
 <br> git clone - to copy github to local folder
 
+<br>
+git restore - to restore or undo in the code or file
